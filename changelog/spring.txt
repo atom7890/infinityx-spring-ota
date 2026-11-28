@@ -1,9 +1,17 @@
-INFINITY-X 4.2 BUILD 20-11-26
+INFINITY-X 4.3 BUILD 04-12-26
 
-- Sync with the latest Project Infinity-X sources
-- Dialer: Revamp UI to Material Compose
-- Messaging: Revamp UI to Material Compose
-- Updater: Revamp UI & Fix live download progress updates
+• Sync with the latest Infinity-X sources
+• Merged DEC 2026 security patches
+• Restored LHDC on supported devices
+• Improved refresh rate handling and idle battery life
+• Caller-screen customisation & more gestures
+• Option to skip the screen recording countdown
+• New screen-off animations and finer Monet controls
+• Weather AQI & App Lock support for Settings
+• Game compatibility & pink screens
+• App Lock timeouts & status bar brightness controls
+• Lingering notification blur & lock-screen flicker
+• Active media apps closing during aggressive standby
 
 Support Group: https://t.me/xiaomi_spring_support
 Updates: https://t.me/xiaomi_spring_updates
