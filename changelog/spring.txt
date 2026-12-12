@@ -1,17 +1,14 @@
-INFINITY-X 4.3 BUILD 04-12-26
+INFINITY-X 4.3 BUILD 12-12-2026
 
-• Sync with the latest Infinity-X sources
-• Merged DEC 2026 security patches
-• Restored LHDC on supported devices
-• Improved refresh rate handling and idle battery life
-• Caller-screen customisation & more gestures
-• Option to skip the screen recording countdown
-• New screen-off animations and finer Monet controls
-• Weather AQI & App Lock support for Settings
-• Game compatibility & pink screens
-• App Lock timeouts & status bar brightness controls
-• Lingering notification blur & lock-screen flicker
-• Active media apps closing during aggressive standby
+• Switched to the spring OSS-Kernel
+• Fixed touch and double tap to wake on Tianma (FT8725) panels
+• XiaomiParts added: thermal profiles, display saturation, clear speaker
+• Added: Charge Control
+• Include Dolby codecs in the Blair configuration 
+• Fix deep buffer audio routing
+• Recovery: fix fastbootd USB, add touch firmware
+• Camera: torch keeps high strength until switched off
+• Many SELinux fixes
 
 Support Group: https://t.me/xiaomi_spring_support
 Updates: https://t.me/xiaomi_spring_updates
