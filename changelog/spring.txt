@@ -1,14 +1,22 @@
-INFINITY-X 4.3 BUILD 12-12-2026
+INFINITY-X 4.3 BUILD 30-12-2026
 
-• Switched to the spring OSS-Kernel
-• Fixed touch and double tap to wake on Tianma (FT8725) panels
-• XiaomiParts added: thermal profiles, display saturation, clear speaker
-• Added: Charge Control
-• Include Dolby codecs in the Blair configuration 
-• Fix deep buffer audio routing
-• Recovery: fix fastbootd USB, add touch firmware
-• Camera: torch keeps high strength until switched off
-• Many SELinux fixes
+• Synced with the latest Infinity X source.
+• Updated blobs from HyperOS OS3.0.306.0.WOUMIXM
+• Enabled VoNR for Jio, Airtel and Vi
+• Added auto-brightness curve
+• XiaomiParts: added a 40 MHz switch for 2.4 GHz Wi-Fi (off by default)
+• Fixed the phone staying awake in pocket mode
+• Fixed a SELinux denial in XiaomiParts
+
+Kernel (non-root)
+• Built with ThinLTO
+• Faster ARM64 memory routines
+• F2FS and ext4 tweaks
+• Scheduler, alarm and sleep/wakeup tweaks
+• Lower filesystem cache pressure
+• Added BBR, CAKE and PIE network options
+• Less kernel log spam
+• No built-in root
 
 Support Group: https://t.me/xiaomi_spring_support
 Updates: https://t.me/xiaomi_spring_updates
