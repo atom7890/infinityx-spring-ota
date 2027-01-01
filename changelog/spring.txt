@@ -1,22 +1,26 @@
-INFINITY-X 4.3 BUILD 30-12-2026
+INFINITY-X 4.3 BUILD 01-01-2027
 
-• Synced with the latest Infinity X source.
-• Updated blobs from HyperOS OS3.0.306.0.WOUMIXM
-• Enabled VoNR for Jio, Airtel and Vi
-• Added auto-brightness curve
-• XiaomiParts: added a 40 MHz switch for 2.4 GHz Wi-Fi (off by default)
-• Fixed the phone staying awake in pocket mode
-• Fixed a SELinux denial in XiaomiParts
+Bypass charging
+• Added a switch under Settings > Battery
+• Above 30% the phone runs from the charger without charging the battery
+• Lock screen shows "Bypass charging on"
+• Shows a notification while it is on
+• Turns off after a restart
 
-Kernel (non-root)
-• Built with ThinLTO
-• Faster ARM64 memory routines
-• F2FS and ext4 tweaks
-• Scheduler, alarm and sleep/wakeup tweaks
-• Lower filesystem cache pressure
-• Added BBR, CAKE and PIE network options
-• Less kernel log spam
-• No built-in root
+Dolby
+• Fixed bass, mid and treble boosts stacking
+
+Device tree
+• Default thermal profile is now Normal, so a cool phone is no longer held below top speed
+• Corrected the super partition size
+• Display feature library is now built from source
+
+Vendor tree
+• Removed the stock display feature library, replaced by the open-source one
+
+Xiaomi hardware
+• Updated to the latest LineageOS source
+• Added the open-source display feature interface
 
 Support Group: https://t.me/xiaomi_spring_support
 Updates: https://t.me/xiaomi_spring_updates
